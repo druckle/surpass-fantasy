@@ -1,0 +1,12 @@
+2026/05/06-11:45:08.775 f6c Recovering log #156
+2026/05/06-11:45:08.775 f6c Level-0 table #158: started
+2026/05/06-11:45:08.779 f6c Level-0 table #158: 7752 bytes OK
+2026/05/06-11:45:08.783 f6c Delete type=0 #156
+2026/05/06-11:45:08.783 f6c Delete type=3 #155
+2026/05/06-12:05:12.263 65cc Compacting 2@0 + 1@1 files
+2026/05/06-12:05:12.272 65cc Generated table #160@0: 340 keys, 208085 bytes
+2026/05/06-12:05:12.272 65cc Compacted 2@0 + 1@1 files => 208085 bytes
+2026/05/06-12:05:12.273 65cc compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/05/06-12:05:12.273 65cc Delete type=2 #151
+2026/05/06-12:05:12.274 65cc Delete type=2 #153
+2026/05/06-12:05:12.274 65cc Delete type=2 #158
